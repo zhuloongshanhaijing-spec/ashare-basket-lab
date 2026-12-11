@@ -6,9 +6,9 @@
 
     $ python3 -c "<AST 扫描候选目录全部 .py，列出所有 import 的顶层模块>"
 
-    py_files=12
+    py_files=13
     local_modules=['core', 'demo']
-    stdlib_modules=['contextlib', 'dataclasses', 'datetime', 'io', 'json', 'os', 'random', 'sys', 'tempfile', 'time', 'typing']
+    stdlib_modules=['argparse', 'contextlib', 'csv', 'dataclasses', 'datetime', 'io', 'json', 'os', 'random', 'sys', 'tempfile', 'time', 'typing']
     third_party_modules=[]
 
 结论：

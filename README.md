@@ -81,7 +81,7 @@
 - [第三方声明](THIRD_PARTY_NOTICES.md)
 - [安全说明](SECURITY.md)
 - [自己审一遍](TRUST.md)
-- [贡献匿名成交记录](contrib/README.md)
+- [贡献成交记录](contrib/README.md)
 
 ## 许可
 

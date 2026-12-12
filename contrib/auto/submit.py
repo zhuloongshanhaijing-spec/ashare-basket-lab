@@ -63,9 +63,9 @@ def create_issue_gh(repo, title, body_path, label=DEFAULT_LABEL, dry_run=False):
 def _quote(text):
     out = []
     for byte in text.encode("utf-8"):
-        char = chr(byte)
-        if char.isalnum() or char in "-_.~":
-            out.append(char)
+        if ((48 <= byte <= 57) or (65 <= byte <= 90) or (97 <= byte <= 122)
+                or byte in (45, 46, 95, 126)):
+            out.append(chr(byte))
         else:
             out.append("%%%02X" % byte)
     return "".join(out)
@@ -77,12 +77,13 @@ def issue_url(repo, title, body):
 
 
 def open_issue_url(repo, title, body):
-    """返回 (成功?, 给人看的一句话)。正文太长时预填链接不可靠，直接拒绝。"""
-    if len(body) > MAX_URL_CHARS:
-        return False, ("正文 %d 字符，超过预填链接的上限 %d；"
-                       "请改用 --submit gh 或 --submit file" % (len(body), MAX_URL_CHARS))
+    """返回 (成功?, 给人看的一句话)。预填链接超长会被服务端拒收，直接拒绝。"""
+    url = issue_url(repo, title, body)
+    if len(url) > MAX_URL_CHARS:
+        return False, ("预填链接 %d 字符，超过上限 %d；"
+                       "请改用 --submit gh 或 --submit file" % (len(url), MAX_URL_CHARS))
     try:
-        webbrowser.open(issue_url(repo, title, body))
+        webbrowser.open(url)
     except Exception as exc:
         return False, "打不开浏览器：" + str(exc)[:120]
     return True, "已在浏览器里打开预填的 issue 页面，点提交即可"

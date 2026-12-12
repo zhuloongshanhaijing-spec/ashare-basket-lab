@@ -1,0 +1,92 @@
+{
+  "batches": 0,
+  "by_lots_bucket": [
+    {
+      "filled_orders": 0,
+      "filled_shares": 0,
+      "lots_bucket": "1",
+      "notional": 0.0,
+      "ordered_shares": 0,
+      "orders": 0
+    },
+    {
+      "filled_orders": 0,
+      "filled_shares": 0,
+      "lots_bucket": "2-5",
+      "notional": 0.0,
+      "ordered_shares": 0,
+      "orders": 0
+    },
+    {
+      "filled_orders": 0,
+      "filled_shares": 0,
+      "lots_bucket": "6-10",
+      "notional": 0.0,
+      "ordered_shares": 0,
+      "orders": 0
+    },
+    {
+      "filled_orders": 0,
+      "filled_shares": 0,
+      "lots_bucket": "11-20",
+      "notional": 0.0,
+      "ordered_shares": 0,
+      "orders": 0
+    },
+    {
+      "filled_orders": 0,
+      "filled_shares": 0,
+      "lots_bucket": "21-50",
+      "notional": 0.0,
+      "ordered_shares": 0,
+      "orders": 0
+    },
+    {
+      "filled_orders": 0,
+      "filled_shares": 0,
+      "lots_bucket": "51-100",
+      "notional": 0.0,
+      "ordered_shares": 0,
+      "orders": 0
+    },
+    {
+      "filled_orders": 0,
+      "filled_shares": 0,
+      "lots_bucket": "101+",
+      "notional": 0.0,
+      "ordered_shares": 0,
+      "orders": 0
+    }
+  ],
+  "by_status": {
+    "cancelled": 0,
+    "expired": 0,
+    "filled": 0,
+    "partial": 0,
+    "rejected": 0
+  },
+  "contributors": 0,
+  "fee_total": 0.0,
+  "fill_rate": null,
+  "fill_rate_median": null,
+  "filled_notional": 0.0,
+  "filled_orders": 0,
+  "filled_shares": 0,
+  "generated_at": "2026-12-11T12:38:47+0800",
+  "ordered_shares": 0,
+  "orders_total": 0,
+  "schema": "contrib.pool.v1",
+  "share_fill_rate": null,
+  "skipped": {
+    "duplicate": 0,
+    "invalid": 0,
+    "overlap": 0
+  },
+  "slippage_bps_median_of_medians": null,
+  "slippage_n": 0,
+  "top_contributor_share": null,
+  "window": {
+    "first": null,
+    "last": null
+  }
+}

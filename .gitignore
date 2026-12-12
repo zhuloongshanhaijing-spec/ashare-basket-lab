@@ -2,3 +2,7 @@
 out/
 __pycache__/
 *.pyc
+
+# 贡献自动路的本地状态（随机假名 + 上次交到哪一天）与维护者收件箱：都不入库
+.contrib_state/
+contrib/inbox/
